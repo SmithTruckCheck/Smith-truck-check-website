@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smith Truck Check</title>
-<link rel="icon" type="image/png" href="img/logo-icon-sm.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
 <meta name="description" content="Mobile CARB Clean Truck Check emissions testing. A credentialed tester comes to your yard, tests your trucks, and submits results to CARB.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,7 +82,12 @@ header.top { background: var(--surface); border-bottom: 1px solid var(--line); p
 .logo-tag { display: block; font-family: var(--font-body); font-size: .62rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 :root[data-theme="dark"] .logo-text { color: var(--ink); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .logo-text { color: var(--ink); } }
-.foot-logo { display: flex; align-items: center; gap: 12px; }
+.foot-logo { display: inline-flex; background: #ffffff; border-radius: 12px; padding: 10px 14px; }
+.foot-logo-img { height: 44px; width: auto; display: block; }
+.logo-wide { height: 50px; width: auto; display: block; }
+:root[data-theme="dark"] .logo-wide { background: #ffffff; border-radius: 10px; padding: 4px 8px; box-sizing: content-box; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .logo-wide { background: #ffffff; border-radius: 10px; padding: 4px 8px; box-sizing: content-box; } }
+@media (max-width: 480px) { .logo-wide { height: 40px; } }
 .foot-logo .badge-img { width: 58px; height: 58px; background: #ffffff; border-radius: 12px; padding: 6px; flex: none; }
 .foot-logo .logo-text { color: #ffffff; }
 nav.main { display: flex; gap: 22px; align-items: center; }
@@ -359,8 +364,7 @@ footer .areas li { margin-bottom: 6px; }
   <div class="stripe" aria-hidden="true"></div>
   <div class="wrap">
     <a class="logo" href="#home" aria-label="Smith Truck Check home">
-      <img class="logo-mark" src="img/logo-icon-sm.png" alt="" width="46" height="46">
-      <span class="logo-text">Smith Truck Check<span class="logo-tag">Mobile Clean Truck Check testing</span></span>
+      <img class="logo-wide" src="img/logo-wide.png" alt="Smith Truck Check" width="432" height="120">
     </a>
     <nav class="main" aria-label="Main">
       <a href="#home" data-tab="home">Home</a>
@@ -667,7 +671,7 @@ footer .areas li { margin-bottom: 6px; }
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <div class="foot-logo"><img class="badge-img" src="img/logo-icon-sm.png" alt="" width="58" height="58"><span class="logo-text">Smith Truck Check</span></div>
+        <div class="foot-logo"><img class="foot-logo-img" src="img/logo-wide.png" alt="Smith Truck Check" width="432" height="120"></div>
         <p>Mobile Clean Truck Check testing for trucks and fleets.</p>
         <ul style="margin-top:14px">
           <li>(916) 607-7029</li>
